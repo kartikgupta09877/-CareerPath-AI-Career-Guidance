@@ -1,0 +1,28 @@
+# Local configuration and credentials
+backend/.env
+frontend/.env
+
+# Runtime data may contain user resumes and other personal information
+backend/app/uploads/
+backend/app/core/local_storage/
+
+# Local environments and generated files
+backend/venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+
+# Additional exclusions
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+node_modules/
+dist/
+build/
+*.log
+.vscode/
+.idea/

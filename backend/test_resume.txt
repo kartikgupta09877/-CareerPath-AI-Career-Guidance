@@ -1,0 +1,18 @@
+
+    ALEX RIVERS
+    Software Engineer | alex@university.edu
+    
+    SKILLS:
+    Python, FastAPI, React, JavaScript, SQL, Git, Data Structures & Algorithms.
+    
+    EXPERIENCE:
+    Full-Stack Developer Intern - Tech Solutions Inc. (6 months)
+    - Developed high-performance REST APIs using Python FastAPI and React frontend.
+    - Optimized database queries reducing page load times by 40%.
+    
+    PROJECTS:
+    CareerPath AI Assistant: Built a Retrieval-Augmented Generation system using Qdrant vector database and LangGraph.
+    
+    EDUCATION:
+    B.Tech Computer Science, State University (2020-2024).
+    
